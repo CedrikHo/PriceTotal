@@ -1,0 +1,3 @@
+# PriceTotal Streamlit App
+streamlit
+Pillow
